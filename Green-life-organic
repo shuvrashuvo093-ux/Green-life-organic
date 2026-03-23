@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Green Life Organic</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body {
+    font-family: Arial;
+    margin: 0;
+    background: #f0fff0;
+}
+
+header {
+    background: linear-gradient(green, #2e7d32);
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+nav {
+    background: #1b5e20;
+    text-align: center;
+    padding: 10px;
+}
+
+nav a {
+    color: white;
+    margin: 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.hero {
+    text-align: center;
+    padding: 30px;
+}
+
+.products {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+.card {
+    background: white;
+    width: 220px;
+    padding: 15px;
+    border-radius: 15px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+button {
+    background: #25D366;
+    color: white;
+    border: none;
+    padding: 10px;
+    width: 100%;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+footer {
+    background: #1b5e20;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+</style>
+
+<script>
+function order(product) {
+    let phone = "8801XXXXXXXXX"; // তোমার নাম্বার বসাও
+    let message = "I want to order " + product + " from Green Life Organic";
+    let url = "https://wa.me/" + phone + "?text=" + encodeURIComponent(message);
+    window.open(url, "_blank");
+}
+</script>
+
+</head>
+
+<body>
+
+<header>
+<h1>🌿 Green Life Organic</h1>
+<p>প্রাকৃতিক পণ্যে সুস্থ জীবন</p>
+</header>
+
+<nav>
+<a href="#">Home</a>
+<a href="#">Products</a>
+<a href="#">Contact</a>
+</nav>
+
+<div class="hero">
+<h2>100% Organic & Fresh Products</h2>
+<p>গ্রাম থেকে সরাসরি আপনার ঘরে</p>
+</div>
+
+<div class="products">
+
+<div class="card">
+<h3>🍯 মধু</h3>
+<p>500৳</p>
+<button onclick="order('Honey')">WhatsApp Order</button>
+</div>
+
+<div class="card">
+<h3>🥛 ঘি</h3>
+<p>800৳</p>
+<button onclick="order('Ghee')">WhatsApp Order</button>
+</div>
+
+<div class="card">
+<h3>🌾 চাল</h3>
+<p>60৳/কেজি</p>
+<button onclick="order('Rice')">WhatsApp Order</button>
+</div>
+
+</div>
+
+<div class="hero">
+<h2>যোগাযোগ</h2>
+<p>📞 01XXXXXXXXX</p>
+<p>📘 Facebook: Green Life Organic</p>
+</div>
+
+<footer>
+<p>© 2026 Green Life Organic</p>
+</footer>
+
+</body>
+</html>
